@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+# Datos privados: archivos subidos y respaldos cifrados
+server/uploads/
+server/backups/
+*.dump
+*.dump.enc
