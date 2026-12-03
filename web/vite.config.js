@@ -16,7 +16,7 @@ export default defineConfig({
       manifest: {
         id: '/',
         name: 'Taller de Laptops y CPUs · Administración',
-        short_name: 'Taller PC',
+        short_name: 'Sistema_TC',
         description: 'Inventario, ventas y reparaciones del taller.',
         lang: 'es-MX',
         start_url: '/',
