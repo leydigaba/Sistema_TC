@@ -9,3 +9,5 @@ server/uploads/
 server/backups/
 *.dump
 *.dump.enc
+
+.vercel
