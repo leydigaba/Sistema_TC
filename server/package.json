@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
-    "vercel-build": "node scripts/vercel-build.js",
+    "build": "node scripts/vercel-build.js",
     "db:migrate": "node scripts/migrate.js",
     "db:seed": "node scripts/seed.js",
     "db:seed:demo": "node scripts/seed.js --demo",

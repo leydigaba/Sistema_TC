@@ -1,6 +1,6 @@
 'use strict';
 /**
- * Se ejecuta en cada despliegue de Vercel (script "vercel-build").
+ * Se ejecuta en cada despliegue de Vercel (script "build" de server/package.json).
  * Aplica las migraciones pendientes y, si ADMIN_EMAIL y ADMIN_PASSWORD están
  * definidas, crea el administrador inicial (no modifica uno que ya exista).
  * Ambos pasos son seguros de repetir.
